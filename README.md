@@ -10,9 +10,18 @@ https://aligator80.github.io/Ikarus-repo/addons.xml
 
 ## Aktualni verze
 
-- `plugin.video.ikarus.db` - `0.1.32`
+- `plugin.video.ikarus.db` - `0.1.33`
 - `plugin.video.ikarus` - `0.1.24`
 - `repository.ikarus` - `1.0.1`
+
+## Ikarus DB 0.1.33
+
+- Adresa serveru a prihlasovaci udaje serveru/WebShare se meni az po potvrzeni radku v samostatne klavesnici.
+- Pouhe najeti na radek neumozni omylem upravit nebo umazat znak.
+- Zruseni klavesnice zachova puvodni hodnotu; hesla a TMDB API klic jsou pri zadavani maskovane.
+- Puvodni ulozene prihlaseni zustava zachovane, neni nutne jej znovu zadavat.
+
+[Instalacni balicek Ikarus DB 0.1.33](zips/plugin.video.ikarus.db/plugin.video.ikarus.db-0.1.33.zip)
 
 ## Ikarus DB 0.1.32
 
@@ -284,6 +293,7 @@ https://aligator80.github.io/Ikarus-repo/addons.xml
 1. Zvednout verzi v `plugin.video.ikarus/addon.xml`.
 2. Dopsat zmeny do `<news>` v `plugin.video.ikarus/addon.xml` a pripadne do `plugin.video.ikarus/resources/lib/version_info.py`.
 3. Spustit `ikarus-repo-tools/build_and_upload_repo.cmd`.
+
 
 
 
