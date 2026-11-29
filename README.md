@@ -10,9 +10,18 @@ https://aligator80.github.io/Ikarus-repo/addons.xml
 
 ## Aktualni verze
 
-- `plugin.video.ikarus.db` - `0.1.33`
+- `plugin.video.ikarus.db` - `0.1.34`
 - `plugin.video.ikarus` - `0.1.24`
 - `repository.ikarus` - `1.0.1`
+
+## Ikarus DB 0.1.34
+
+- Otevirani Nastaveni zacina informacnim radkem; potvrzeni vstupu uz neaktivuje upravu adresy serveru.
+- V Nastaveni > Diagnostika lze rucne odeslat kodi.log primo z Android TV boxu i notebooku.
+- Server uchovava posledni tri logy kazdeho zarizeni a spravce je vidi v Diagnostika Kodi.
+- Prenasi se nejvyse posledni 2 MB po odstraneni rozpoznanych citlivych udaju a podepsanych odkazu.
+
+[Instalacni balicek Ikarus DB 0.1.34](zips/plugin.video.ikarus.db/plugin.video.ikarus.db-0.1.34.zip)
 
 ## Ikarus DB 0.1.33
 
@@ -293,6 +302,7 @@ https://aligator80.github.io/Ikarus-repo/addons.xml
 1. Zvednout verzi v `plugin.video.ikarus/addon.xml`.
 2. Dopsat zmeny do `<news>` v `plugin.video.ikarus/addon.xml` a pripadne do `plugin.video.ikarus/resources/lib/version_info.py`.
 3. Spustit `ikarus-repo-tools/build_and_upload_repo.cmd`.
+
 
 
 
