@@ -299,7 +299,7 @@
     </assets>
   </extension>
 </addon>
-<addon id="plugin.video.ikarus.db" name="Ikarus DB - ver 0.1.35" version="0.1.35" provider-name="Ikarus">
+<addon id="plugin.video.ikarus.db" name="Ikarus DB - ver 0.1.36" version="0.1.36" provider-name="Ikarus">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
     <import addon="script.module.requests" version="2.18.4" />
@@ -307,6 +307,7 @@
   <extension point="xbmc.python.pluginsource" library="main.py">
     <provides>video</provides>
   </extension>
+  <extension point="xbmc.service" library="service.py" />
   <extension point="xbmc.addon.metadata">
     <summary lang="cs_CZ">Filmy a serialy ze serveru Ikarus</summary>
     <summary lang="en_GB">Movies and series from the Ikarus server</summary>
@@ -315,13 +316,14 @@
     <platform>all</platform>
     <license>AGPL-3.0</license>
     <assets><icon>resources/icon.png</icon></assets>
-    <news>[B]0.1.35[/B] - Prehravani zdroju chranenych heslem
-- Ikarus automaticky predava otisk hesla zdroje z katalogu pri ziskani odkazu WebShare.
-- Pri obnoveni vyprsele relace zustava heslo zdroje zachovane.
-- Zdroje bez hesla pouzivaji dosavadni zpusob prehravani.</news>
+    <news>[B]0.1.36[/B] - Volitelny experiment obnovy 1 az 4 bajtu
+- Mistni sluzba obnovuje male zasahy do kontejneru MKV a MP4 behem streamovani.
+- Podporuje HTTP Range, pretaceni a pokracovani bez stazeni celeho filmu.
+- Bezne zdroje zustavaji na dosavadni prime ceste prehravani.</news>
   </extension>
 </addon>
 </addons>
+
 
 
 
