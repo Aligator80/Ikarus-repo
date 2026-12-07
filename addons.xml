@@ -299,7 +299,7 @@
     </assets>
   </extension>
 </addon>
-<addon id="plugin.video.ikarus.db" name="Ikarus DB - ver 0.1.36" version="0.1.36" provider-name="Ikarus">
+<addon id="plugin.video.ikarus.db" name="Ikarus DB - ver 0.1.37" version="0.1.37" provider-name="Ikarus">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
     <import addon="script.module.requests" version="2.18.4" />
@@ -316,7 +316,12 @@
     <platform>all</platform>
     <license>AGPL-3.0</license>
     <assets><icon>resources/icon.png</icon></assets>
-    <news>[B]0.1.36[/B] - Volitelny experiment obnovy 1 az 4 bajtu
+    <news>[B]0.1.37[/B] - Obnova AVI behem prehravani
+- Podpora vratne zmeny tri bajtu v hlavicce video stopy AVI.
+- Obnova za behu vcetne zvuku, HTTP Range a pretaceni bez stazeni celeho filmu.
+- Zachovana podpora dosavadnich zdroju MKV a MP4.
+
+[B]0.1.36[/B] - Volitelny experiment obnovy 1 az 4 bajtu
 - Mistni sluzba obnovuje male zasahy do kontejneru MKV a MP4 behem streamovani.
 - Podporuje HTTP Range, pretaceni a pokracovani bez stazeni celeho filmu.
 - Bezne zdroje zustavaji na dosavadni prime ceste prehravani.</news>

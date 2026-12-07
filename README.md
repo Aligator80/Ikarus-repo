@@ -1,5 +1,15 @@
 # Ikarus Kodi Repository
 
+## Ikarus DB 0.1.37 – obnova AVI
+
+- Podpora průběžné obnovy tří bajtů v hlavičce video stopy AVI.
+- Obraz, zvuk, HTTP Range a přeskakování bez stažení celého filmu.
+- Upravené AVI připravuje Windows uploader od verze 0.4.6; u nových zdrojů je volba zapnutá a lze ji před uploadem vypnout.
+- Zachována podpora dosavadních MKV a MP4.
+
+[Stáhnout Ikarus DB 0.1.37](https://aligator80.github.io/Ikarus-repo/zips/plugin.video.ikarus.db/plugin.video.ikarus.db-0.1.37.zip)
+
+
 Kodi repozitar pro automaticke aktualizace pluginu Ikarus.
 
 ## Adresa repozitare
