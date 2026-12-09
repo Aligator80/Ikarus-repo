@@ -1,31 +1,69 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.ikarus" name="Ikarus - WebShare - ver 0.1.24" version="0.1.24" provider-name="Kokutek Robin">
+<addon id="plugin.video.ikarus.db" name="Ikarus DB - ver 0.1.38" version="0.1.38" provider-name="Ikarus">
   <requires>
-    <!-- Kodi 19+ (Matrix/Nexus/Omega) -->
     <import addon="xbmc.python" version="3.0.0" />
     <import addon="script.module.requests" version="2.18.4" />
-    <import addon="script.module.beautifulsoup4" version="4.0.0" />
   </requires>
   <extension point="xbmc.python.pluginsource" library="main.py">
     <provides>video</provides>
   </extension>
-  <extension point="xbmc.service" library="resources/lib/service_downloads.py" start="startup" />
+  <extension point="xbmc.service" library="service.py" />
   <extension point="xbmc.addon.metadata">
-    <summary lang="cs_CZ">Yet Another Webshare Plugin</summary>
-    <summary lang="en_GB">Yet Another Webshare Plugin</summary>
-    <description lang="cs_CZ">Plugin je pouze procházeč veřejně dostupného webu. Nezodpovídám za obsah poskytovaný tímto webem.</description>
-    <description lang="en_GB">This add-on only simulates browsing a publicly available website. I’m not responsible for the content provided by that site.</description>
-    <disclaimer lang="en_GB">The plugin does not provide any content, it is only a simulation of the browser of a publicly available web site. I am not responsible for the content provided by this site.</disclaimer>
-    <disclaimer lang="sk_SK">Plugin neposkytuje žiaden obsah, je to len simulácia prehliadača verejne dostupnej web stránky. Nie som zodpovedný za obsah, ktorý táto stránka poskytuje.</disclaimer>
-    <disclaimer lang="cs_CZ">Plugin neposkytuje žádný obsah, je to jen simulace prohlížeče veřejně dostupné web stránky. Nejsem zodpovědný za obsah, který tato stránka poskytuje.</disclaimer>
+    <summary lang="cs_CZ">Filmy a serialy ze serveru Ikarus</summary>
+    <summary lang="en_GB">Movies and series from the Ikarus server</summary>
+    <description lang="cs_CZ">Filmovy a serialovy katalog s prehravanim pres WebShare. Filmy podporuji historii a vlastni seznamy uctu Ikarus.</description>
+    <description lang="en_GB">Movie and series catalog with WebShare playback. Movies support watch history and custom lists for your Ikarus account.</description>
     <platform>all</platform>
-    <license>AGPL 3.0</license>
+    <license>AGPL-3.0</license>
+    <assets><icon>resources/icon.png</icon></assets>
+    <news>[B]0.1.38[/B] - Prehravani chranenych serialu
+- Epizody predavaji heslo zdroje pri spusteni i pokracovani.
+- Serialy pouzivaji obnovu upravenych bajtu MKV, MP4 a AVI stejne jako filmy.
+- Spolecna priprava prehravani zachovava vyber zdroje, historii, pretaceni a 3D.
+
+[B]0.1.37[/B] - Obnova AVI behem prehravani
+- Podpora vratne zmeny tri bajtu v hlavicce video stopy AVI.
+- Obnova za behu vcetne zvuku, HTTP Range a pretaceni bez stazeni celeho filmu.
+- Zachovana podpora dosavadnich zdroju MKV a MP4.
+
+[B]0.1.36[/B] - Volitelny experiment obnovy 1 az 4 bajtu
+- Mistni sluzba obnovuje male zasahy do kontejneru MKV a MP4 behem streamovani.
+- Podporuje HTTP Range, pretaceni a pokracovani bez stazeni celeho filmu.
+- Bezne zdroje zustavaji na dosavadni prime ceste prehravani.</news>
+  </extension>
+</addon>
+
+
+
+
+
+
+
+
+<addon id="repository.ikarus" name="Ikarus Repository" version="1.0.1" provider-name="Kokutek Robin">
+  <extension point="xbmc.addon.repository" name="Ikarus Repository">
+    <dir minversion="19.0.0">
+      <info compressed="false">https://aligator80.github.io/Ikarus-repo/addons.xml</info>
+      <checksum>https://aligator80.github.io/Ikarus-repo/addons.xml.md5</checksum>
+      <datadir zip="true">https://aligator80.github.io/Ikarus-repo/zips/</datadir>
+      <hashes>false</hashes>
+    </dir>
+  </extension>
+
+  <extension point="xbmc.addon.metadata">
+    <summary lang="cs_CZ">Repozitar pro Ikarus plugin</summary>
+    <summary lang="en_GB">Repository for the Ikarus plugin</summary>
+    <description lang="cs_CZ">Kodi repozitar pro automaticke aktualizace pluginu Ikarus.</description>
+    <description lang="en_GB">Kodi repository for automatic updates of the Ikarus plugin.</description>
+    <platform>all</platform>
     <assets>
-      <icon>resources/icon.png</icon>
+      <icon>icon.png</icon>
     </assets>
-    <reuselanguageinvoker>true</reuselanguageinvoker>
-    <news>[B]0.1.24[/B] - Ochrana pristupoveho kodu Cinema
+  </extension>
+</addon>
+
+<addon id="plugin.video.ikarus" name="Ikarus - WebShare - ver 0.1.24" version="0.1.24" provider-name="Kokutek Robin"><requires><!-- Kodi 19+ (Matrix/Nexus/Omega) --><import addon="xbmc.python" version="3.0.0" /><import addon="script.module.requests" version="2.18.4" /><import addon="script.module.beautifulsoup4" version="4.0.0" /></requires><extension point="xbmc.python.pluginsource" library="main.py"><provides>video</provides></extension><extension point="xbmc.service" library="resources/lib/service_downloads.py" start="startup" /><extension point="xbmc.addon.metadata"><summary lang="cs_CZ">Yet Another Webshare Plugin</summary><summary lang="en_GB">Yet Another Webshare Plugin</summary><description lang="cs_CZ">Plugin je pouze procházeč veřejně dostupného webu. Nezodpovídám za obsah poskytovaný tímto webem.</description><description lang="en_GB">This add-on only simulates browsing a publicly available website. I’m not responsible for the content provided by that site.</description><disclaimer lang="en_GB">The plugin does not provide any content, it is only a simulation of the browser of a publicly available web site. I am not responsible for the content provided by this site.</disclaimer><disclaimer lang="sk_SK">Plugin neposkytuje žiaden obsah, je to len simulácia prehliadača verejne dostupnej web stránky. Nie som zodpovedný za obsah, ktorý táto stránka poskytuje.</disclaimer><disclaimer lang="cs_CZ">Plugin neposkytuje žádný obsah, je to jen simulace prohlížeče veřejně dostupné web stránky. Nejsem zodpovědný za obsah, který tato stránka poskytuje.</disclaimer><platform>all</platform><license>AGPL 3.0</license><assets><icon>resources/icon.png</icon></assets><reuselanguageinvoker>true</reuselanguageinvoker><news>[B]0.1.24[/B] - Ochrana pristupoveho kodu Cinema
 - Pristupovy kod Cinema se nezobrazuje v informacich, dokumentaci ani zdrojovem textu doplnku.
 - Odemceni Cinema overuje pouze kryptograficky otisk zadaneho kodu.
 
@@ -274,68 +312,5 @@
 - Fronta stahování a volitelné ukládání nalezených zdrojů.
 - Navazování další epizody u seriálů a volba preferovaného zdroje.
 - Synchronizace stavu přehrávání přes GitHub Gist.
-- Vlastní seznamy se synchronizují přes Trakt.TV.</news>
-  </extension>
-</addon>
-
-<addon id="repository.ikarus" name="Ikarus Repository" version="1.0.1" provider-name="Kokutek Robin">
-  <extension point="xbmc.addon.repository" name="Ikarus Repository">
-    <dir minversion="19.0.0">
-      <info compressed="false">https://aligator80.github.io/Ikarus-repo/addons.xml</info>
-      <checksum>https://aligator80.github.io/Ikarus-repo/addons.xml.md5</checksum>
-      <datadir zip="true">https://aligator80.github.io/Ikarus-repo/zips/</datadir>
-      <hashes>false</hashes>
-    </dir>
-  </extension>
-
-  <extension point="xbmc.addon.metadata">
-    <summary lang="cs_CZ">Repozitar pro Ikarus plugin</summary>
-    <summary lang="en_GB">Repository for the Ikarus plugin</summary>
-    <description lang="cs_CZ">Kodi repozitar pro automaticke aktualizace pluginu Ikarus.</description>
-    <description lang="en_GB">Kodi repository for automatic updates of the Ikarus plugin.</description>
-    <platform>all</platform>
-    <assets>
-      <icon>icon.png</icon>
-    </assets>
-  </extension>
-</addon>
-<addon id="plugin.video.ikarus.db" name="Ikarus DB - ver 0.1.37" version="0.1.37" provider-name="Ikarus">
-  <requires>
-    <import addon="xbmc.python" version="3.0.0" />
-    <import addon="script.module.requests" version="2.18.4" />
-  </requires>
-  <extension point="xbmc.python.pluginsource" library="main.py">
-    <provides>video</provides>
-  </extension>
-  <extension point="xbmc.service" library="service.py" />
-  <extension point="xbmc.addon.metadata">
-    <summary lang="cs_CZ">Filmy a serialy ze serveru Ikarus</summary>
-    <summary lang="en_GB">Movies and series from the Ikarus server</summary>
-    <description lang="cs_CZ">Filmovy a serialovy katalog s prehravanim pres WebShare. Filmy podporuji historii a vlastni seznamy uctu Ikarus.</description>
-    <description lang="en_GB">Movie and series catalog with WebShare playback. Movies support watch history and custom lists for your Ikarus account.</description>
-    <platform>all</platform>
-    <license>AGPL-3.0</license>
-    <assets><icon>resources/icon.png</icon></assets>
-    <news>[B]0.1.37[/B] - Obnova AVI behem prehravani
-- Podpora vratne zmeny tri bajtu v hlavicce video stopy AVI.
-- Obnova za behu vcetne zvuku, HTTP Range a pretaceni bez stazeni celeho filmu.
-- Zachovana podpora dosavadnich zdroju MKV a MP4.
-
-[B]0.1.36[/B] - Volitelny experiment obnovy 1 az 4 bajtu
-- Mistni sluzba obnovuje male zasahy do kontejneru MKV a MP4 behem streamovani.
-- Podporuje HTTP Range, pretaceni a pokracovani bez stazeni celeho filmu.
-- Bezne zdroje zustavaji na dosavadni prime ceste prehravani.</news>
-  </extension>
-</addon>
+- Vlastní seznamy se synchronizují přes Trakt.TV.</news></extension></addon>
 </addons>
-
-
-
-
-
-
-
-
-
-
-
