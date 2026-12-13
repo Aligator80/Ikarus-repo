@@ -1,5 +1,15 @@
 # Ikarus Kodi Repository
 
+## Ikarus DB 0.1.39 – naposledy přidané epizody
+
+- „Naposledy přidané“ v seriálech přejmenováno na „Naposledy přidaný seriál“.
+- Nová položka „Naposledy přidaná epizoda“: 200 posledních dostupných seriálových zdrojů podle času přidání.
+- Základní informace vlevo, obrázek vpravo (Estuary); potvrzení otevře běžný výběr zdroje a přehrání.
+- Společný soubor pro více epizod se v časovém seznamu zobrazí jednou.
+- Vyžaduje aktualizované serverové api.php a series_catalog.php.
+
+[Stáhnout Ikarus DB 0.1.39](zips/plugin.video.ikarus.db/plugin.video.ikarus.db-0.1.39.zip)
+
 ## Ikarus DB 0.1.37 – obnova AVI
 
 - Podpora průběžné obnovy tří bajtů v hlavičce video stopy AVI.
@@ -20,7 +30,7 @@ https://aligator80.github.io/Ikarus-repo/addons.xml
 
 ## Aktualni verze
 
-- `plugin.video.ikarus.db` - `0.1.38`
+- `plugin.video.ikarus.db` - `0.1.39`
 - `plugin.video.ikarus` - `0.1.24`
 - `repository.ikarus` - `1.0.1`
 

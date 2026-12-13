@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.ikarus.db" name="Ikarus DB - ver 0.1.38" version="0.1.38" provider-name="Ikarus">
+<addon id="plugin.video.ikarus.db" name="Ikarus DB - ver 0.1.39" version="0.1.39" provider-name="Ikarus">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
     <import addon="script.module.requests" version="2.18.4" />
@@ -17,7 +17,12 @@
     <platform>all</platform>
     <license>AGPL-3.0</license>
     <assets><icon>resources/icon.png</icon></assets>
-    <news>[B]0.1.38[/B] - Prehravani chranenych serialu
+    <news>[B]0.1.39[/B] - Naposledy přidané epizody
+- Přejmenováno Naposledy přidaný seriál.
+- Nová položka Naposledy přidaná epizoda: až 200 posledních zdrojů.
+- Informace vlevo, obrázek vpravo a běžný výběr zdroje k přehrání.
+
+[B]0.1.38[/B] - Prehravani chranenych serialu
 - Epizody predavaji heslo zdroje pri spusteni i pokracovani.
 - Serialy pouzivaji obnovu upravenych bajtu MKV, MP4 a AVI stejne jako filmy.
 - Spolecna priprava prehravani zachovava vyber zdroje, historii, pretaceni a 3D.
