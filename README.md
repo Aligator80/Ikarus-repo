@@ -1,5 +1,11 @@
 # Ikarus Kodi Repository
 
+## Ikarus DB 0.1.42 – ikony hlavní nabídky
+
+Filmy, Seriály, Hledání, Moje seznamy, Rozkoukané, Zhlédnuté a Nastavení mají vlastní ikony.
+
+[Stáhnout Ikarus DB 0.1.42](zips/plugin.video.ikarus.db/plugin.video.ikarus.db-0.1.42.zip)
+
 ## Ikarus DB 0.1.41 – odpočet dalšího dílu
 
 V záhlaví dialogu následujícího dílu se zobrazuje čas do konce právě přehrávané epizody. Při pauze se odpočet zastaví a po přetočení ukáže nový zbývající čas.
@@ -44,7 +50,7 @@ https://aligator80.github.io/Ikarus-repo/addons.xml
 
 ## Aktualni verze
 
-- `plugin.video.ikarus.db` - `0.1.41`
+- `plugin.video.ikarus.db` - `0.1.42`
 - `plugin.video.ikarus` - `0.1.24`
 - `repository.ikarus` - `1.0.1`
 
