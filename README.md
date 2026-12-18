@@ -1,5 +1,13 @@
 # Ikarus Kodi Repository
 
+## Ikarus DB 0.1.40 – přehrávání dalšího dílu
+
+- V nastavení Přehrávání seriálů lze zapnout automatické pokračování a samostatně vypnout nabídku po 90 % dílu.
+- Pokračovat je v nabídce vybrané předem. Potvrzení uloží zhlédnutí a ihned spustí další díl. Zastavit ukončí přehrávání.
+- Navazující díl upřednostní stejné rozlišení. Pokud není dostupné, zkusí nejbližší kvalitu. První díl se spouští obvyklým výběrem zdroje.
+
+[Stáhnout Ikarus DB 0.1.40](zips/plugin.video.ikarus.db/plugin.video.ikarus.db-0.1.40.zip)
+
 ## Ikarus DB 0.1.39 – naposledy přidané epizody
 
 - „Naposledy přidané“ v seriálech přejmenováno na „Naposledy přidaný seriál“.
@@ -30,7 +38,7 @@ https://aligator80.github.io/Ikarus-repo/addons.xml
 
 ## Aktualni verze
 
-- `plugin.video.ikarus.db` - `0.1.39`
+- `plugin.video.ikarus.db` - `0.1.40`
 - `plugin.video.ikarus` - `0.1.24`
 - `repository.ikarus` - `1.0.1`
 
