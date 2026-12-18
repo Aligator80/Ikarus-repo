@@ -1,5 +1,11 @@
 # Ikarus Kodi Repository
 
+## Ikarus DB 0.1.43 – ikony v nabídkách Filmů a Seriálů
+
+Každá položka první úrovně podnabídek Filmy a Seriály má vlastní piktogram. Stejné volby používají stejnou ikonu a poslední přidané epizody mají vlastní symbol.
+
+[Stáhnout Ikarus DB 0.1.43](zips/plugin.video.ikarus.db/plugin.video.ikarus.db-0.1.43.zip)
+
 ## Ikarus DB 0.1.42 – ikony hlavní nabídky
 
 Filmy, Seriály, Hledání, Moje seznamy, Rozkoukané, Zhlédnuté a Nastavení mají vlastní ikony.
@@ -50,7 +56,7 @@ https://aligator80.github.io/Ikarus-repo/addons.xml
 
 ## Aktualni verze
 
-- `plugin.video.ikarus.db` - `0.1.42`
+- `plugin.video.ikarus.db` - `0.1.43`
 - `plugin.video.ikarus` - `0.1.24`
 - `repository.ikarus` - `1.0.1`
 
