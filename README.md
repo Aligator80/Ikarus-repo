@@ -1,5 +1,11 @@
 # Ikarus Kodi Repository
 
+## Ikarus DB 0.1.41 – odpočet dalšího dílu
+
+V záhlaví dialogu následujícího dílu se zobrazuje čas do konce právě přehrávané epizody. Při pauze se odpočet zastaví a po přetočení ukáže nový zbývající čas.
+
+[Stáhnout Ikarus DB 0.1.41](zips/plugin.video.ikarus.db/plugin.video.ikarus.db-0.1.41.zip)
+
 ## Ikarus DB 0.1.40 – přehrávání dalšího dílu
 
 - V nastavení Přehrávání seriálů lze zapnout automatické pokračování a samostatně vypnout nabídku po 90 % dílu.
@@ -38,7 +44,7 @@ https://aligator80.github.io/Ikarus-repo/addons.xml
 
 ## Aktualni verze
 
-- `plugin.video.ikarus.db` - `0.1.40`
+- `plugin.video.ikarus.db` - `0.1.41`
 - `plugin.video.ikarus` - `0.1.24`
 - `repository.ikarus` - `1.0.1`
 
