@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.ikarus.db" name="Ikarus DB - ver 0.1.43" version="0.1.43" provider-name="Ikarus">
+<addon id="plugin.video.ikarus.db" name="Ikarus DB - ver 0.1.44" version="0.1.44" provider-name="Ikarus">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
     <import addon="script.module.requests" version="2.18.4" />
@@ -17,7 +17,10 @@
     <platform>all</platform>
     <license>AGPL-3.0</license>
     <assets><icon>resources/icon.png</icon></assets>
-    <news>[B]0.1.43[/B] - Ikony v nabídkách Filmů a Seriálů
+    <news>[B]0.1.44[/B] - Diagnostika získávání odkazu k přehrání
+- Kodi rozlišuje výběr zdroje, chyby sítě a odpovědi WebShare. Diagnostika nezapisuje přihlašovací údaje ani odkazy.
+
+[B]0.1.43[/B] - Ikony v nabídkách Filmů a Seriálů
 - Vlastní symboly pro položky obou podnabídek. Stejné volby používají stejnou ikonu.
 
 [B]0.1.42[/B] - Ikony hlavní nabídky

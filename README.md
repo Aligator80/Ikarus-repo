@@ -1,5 +1,11 @@
 # Ikarus Kodi Repository
 
+## Ikarus DB 0.1.44 – diagnostika přehrávání
+
+Kodi log rozlišuje chybu získání zdroje, síťové potíže a odpověď WebShare. Diagnostika nezapisuje hesla, tokeny ani odkazy k přehrání.
+
+[Stáhnout Ikarus DB 0.1.44](zips/plugin.video.ikarus.db/plugin.video.ikarus.db-0.1.44.zip)
+
 ## Ikarus DB 0.1.43 – ikony v nabídkách Filmů a Seriálů
 
 Každá položka první úrovně podnabídek Filmy a Seriály má vlastní piktogram. Stejné volby používají stejnou ikonu a poslední přidané epizody mají vlastní symbol.
