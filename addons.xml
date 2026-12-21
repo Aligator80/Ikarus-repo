@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.ikarus.db" name="Ikarus DB - ver 0.1.46" version="0.1.46" provider-name="Ikarus">
+<addon id="plugin.video.ikarus.db" name="Ikarus DB - ver 0.1.47" version="0.1.47" provider-name="Ikarus">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
     <import addon="script.module.requests" version="2.18.4" />
@@ -17,7 +17,10 @@
     <platform>all</platform>
     <license>AGPL-3.0</license>
     <assets><icon>resources/icon.png</icon></assets>
-    <news>[B]0.1.46[/B] - Autoři a počty filmů v seznamech
+    <news>[B]0.1.47[/B] - Náhradní zdroj filmu
+- Pokud WebShare ohlásí dočasně nedostupný soubor, doplněk zkusí náhradní zdroj stejného filmu. Při neúspěchu zobrazí důvody obou pokusů.
+
+[B]0.1.46[/B] - Autoři a počty filmů v seznamech
 - Ve sdílených seznamech se zobrazuje uživatelské jméno autora a počet filmů. Vlastní sdílené seznamy jsou zelené v nabídce Moje seznamy, kde mají všechny seznamy počet filmů.
 
 [B]0.1.45[/B] - Sdílené seznamy

@@ -1,5 +1,11 @@
 # Ikarus Kodi Repository
 
+## Ikarus DB 0.1.47 – náhradní zdroj filmu
+
+Pokud WebShare ohlásí dočasně nedostupný soubor, doplněk zkusí náhradní zdroj stejného filmu. Při neúspěchu zobrazí důvody obou pokusů.
+
+[Stáhnout Ikarus DB 0.1.47](zips/plugin.video.ikarus.db/plugin.video.ikarus.db-0.1.47.zip)
+
 ## Ikarus DB 0.1.46 – autoři a počty filmů v seznamech
 
 Sdílené seznamy ostatních uživatelů zobrazují autora a počet filmů. Vlastní sdílené seznamy jsou zelené v nabídce Moje seznamy.
