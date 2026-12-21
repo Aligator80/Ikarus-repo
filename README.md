@@ -1,5 +1,11 @@
 # Ikarus Kodi Repository
 
+## Ikarus DB 0.1.50 – abecední složky filmů a seriálů
+
+Řazení ignoruje diakritiku. Složky s více než 25 tituly se člení podle dalšího znaku názvu a zobrazují počty položek.
+
+[Stáhnout Ikarus DB 0.1.50](zips/plugin.video.ikarus.db/plugin.video.ikarus.db-0.1.50.zip)
+
 ## Ikarus DB 0.1.49 – spolehlivější počty v nabídce
 
 Nabídka načítá počty filmů a seriálů samostatným požadavkem. Pokud se některý počet nepodaří obnovit, Kodi zobrazí poslední uloženou hodnotu.
