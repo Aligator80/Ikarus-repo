@@ -1,5 +1,11 @@
 # Ikarus Kodi Repository
 
+## Ikarus DB 0.1.45 – sdílené seznamy
+
+V nabídce Moje seznamy lze zapnout nebo zrušit sdílení. Vlastní sdílené seznamy jsou červené a seznamy ostatních uživatelů zelené.
+
+[Stáhnout Ikarus DB 0.1.45](zips/plugin.video.ikarus.db/plugin.video.ikarus.db-0.1.45.zip)
+
 ## Ikarus DB 0.1.44 – diagnostika přehrávání
 
 Kodi log rozlišuje chybu získání zdroje, síťové potíže a odpověď WebShare. Diagnostika nezapisuje hesla, tokeny ani odkazy k přehrání.
