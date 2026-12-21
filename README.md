@@ -1,5 +1,11 @@
 # Ikarus Kodi Repository
 
+## Ikarus DB 0.1.51 – abeceda bez prázdných složek
+
+V abecedě filmů a seriálů se zobrazují pouze skupiny s alespoň jedním titulem.
+
+[Stáhnout Ikarus DB 0.1.51](zips/plugin.video.ikarus.db/plugin.video.ikarus.db-0.1.51.zip)
+
 ## Ikarus DB 0.1.50 – abecední složky filmů a seriálů
 
 Řazení ignoruje diakritiku. Složky s více než 25 tituly se člení podle dalšího znaku názvu a zobrazují počty položek.
