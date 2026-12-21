@@ -1,5 +1,11 @@
 # Ikarus Kodi Repository
 
+## Ikarus DB 0.1.49 – spolehlivější počty v nabídce
+
+Nabídka načítá počty filmů a seriálů samostatným požadavkem. Pokud se některý počet nepodaří obnovit, Kodi zobrazí poslední uloženou hodnotu.
+
+[Stáhnout Ikarus DB 0.1.49](zips/plugin.video.ikarus.db/plugin.video.ikarus.db-0.1.49.zip)
+
 ## Ikarus DB 0.1.48 – nabídka zdrojů podle role účtu
 
 Zatím nezařazené zdroje a hledání nových zdrojů vidí moderátor a administrátor. Položku pro schvalování zdrojů vidí administrátor.

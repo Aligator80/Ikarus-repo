@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.ikarus.db" name="Ikarus DB - ver 0.1.48" version="0.1.48" provider-name="Ikarus">
+<addon id="plugin.video.ikarus.db" name="Ikarus DB - ver 0.1.49" version="0.1.49" provider-name="Ikarus">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
     <import addon="script.module.requests" version="2.18.4" />
@@ -17,7 +17,10 @@
     <platform>all</platform>
     <license>AGPL-3.0</license>
     <assets><icon>resources/icon.png</icon></assets>
-    <news>[B]0.1.48[/B] - Nabídka zdrojů podle role účtu
+    <news>[B]0.1.49[/B] - Spolehlivější počty v nabídce
+- Nabídka obnovuje počty filmů a seriálů samostatným požadavkem v pětiminutových intervalech. Při výpadku zobrazí poslední uložené hodnoty.
+
+[B]0.1.48[/B] - Nabídka zdrojů podle role účtu
 - Zatím nezařazené zdroje a hledání nových zdrojů vidí moderátor a administrátor. Položku pro schvalování zdrojů vidí administrátor.
 
 [B]0.1.47[/B] - Náhradní zdroj filmu
