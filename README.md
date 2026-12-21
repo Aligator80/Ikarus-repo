@@ -1,5 +1,11 @@
 # Ikarus Kodi Repository
 
+## Ikarus DB 0.1.48 – nabídka zdrojů podle role účtu
+
+Zatím nezařazené zdroje a hledání nových zdrojů vidí moderátor a administrátor. Položku pro schvalování zdrojů vidí administrátor.
+
+[Stáhnout Ikarus DB 0.1.48](zips/plugin.video.ikarus.db/plugin.video.ikarus.db-0.1.48.zip)
+
 ## Ikarus DB 0.1.47 – náhradní zdroj filmu
 
 Pokud WebShare ohlásí dočasně nedostupný soubor, doplněk zkusí náhradní zdroj stejného filmu. Při neúspěchu zobrazí důvody obou pokusů.
