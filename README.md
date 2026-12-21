@@ -1,5 +1,11 @@
 # Ikarus Kodi Repository
 
+## Ikarus DB 0.1.46 – autoři a počty filmů v seznamech
+
+Sdílené seznamy ostatních uživatelů zobrazují autora a počet filmů. Vlastní sdílené seznamy jsou zelené v nabídce Moje seznamy.
+
+[Stáhnout Ikarus DB 0.1.46](zips/plugin.video.ikarus.db/plugin.video.ikarus.db-0.1.46.zip)
+
 ## Ikarus DB 0.1.45 – sdílené seznamy
 
 V nabídce Moje seznamy lze zapnout nebo zrušit sdílení. Vlastní sdílené seznamy jsou červené a seznamy ostatních uživatelů zelené.
