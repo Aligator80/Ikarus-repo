@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.ikarus.db" name="Ikarus DB - ver 0.1.51" version="0.1.51" provider-name="Ikarus">
+<addon id="plugin.video.ikarus.db" name="Ikarus DB - ver 0.1.52" version="0.1.52" provider-name="Ikarus">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
     <import addon="script.module.requests" version="2.18.4" />
@@ -17,7 +17,10 @@
     <platform>all</platform>
     <license>AGPL-3.0</license>
     <assets><icon>resources/icon.png</icon></assets>
-    <news>[B]0.1.51[/B] - Abeceda bez prázdných složek
+    <news>[B]0.1.52[/B] - Přehrávání při výpadku ověření WebShare
+- Pokud kontrola relace vyprší, Kodi zkusí získat odkaz s poslední ověřenou relací stejného účtu.
+
+[B]0.1.51[/B] - Abeceda bez prázdných složek
 - V abecedě filmů a seriálů se zobrazují pouze skupiny s alespoň jedním titulem.
 
 [B]0.1.50[/B] - Abecední složky filmů a seriálů

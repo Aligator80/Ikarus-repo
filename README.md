@@ -1,5 +1,11 @@
 # Ikarus Kodi Repository
 
+## Ikarus DB 0.1.52 – přehrávání při výpadku ověření WebShare
+
+Pokud ověření relace vyprší, Kodi zkusí získat odkaz s poslední ověřenou relací stejného účtu WebShare.
+
+[Stáhnout Ikarus DB 0.1.52](zips/plugin.video.ikarus.db/plugin.video.ikarus.db-0.1.52.zip)
+
 ## Ikarus DB 0.1.51 – abeceda bez prázdných složek
 
 V abecedě filmů a seriálů se zobrazují pouze skupiny s alespoň jedním titulem.
