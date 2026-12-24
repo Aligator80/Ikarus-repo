@@ -1,5 +1,11 @@
 # Ikarus Kodi Repository
 
+## Ikarus DB 0.1.53 – autor sdíleného seznamu
+
+Autor sdíleného seznamu se zobrazuje v hranatých závorkách za názvem a před počtem filmů.
+
+[Stáhnout Ikarus DB 0.1.53](zips/plugin.video.ikarus.db/plugin.video.ikarus.db-0.1.53.zip)
+
 ## Ikarus DB 0.1.52 – přehrávání při výpadku ověření WebShare
 
 Pokud ověření relace vyprší, Kodi zkusí získat odkaz s poslední ověřenou relací stejného účtu WebShare.
