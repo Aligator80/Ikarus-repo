@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.ikarus" name="Ikarus - WebShare - ver 0.1.25" version="0.1.25" provider-name="Kokutek Robin">
+<addon id="plugin.video.ikarus" name="Ikarus - WebShare - ver 0.1.26" version="0.1.26" provider-name="Kokutek Robin">
   <requires>
     <!-- Kodi 19+ (Matrix/Nexus/Omega) -->
     <import addon="xbmc.python" version="3.0.0" />
@@ -25,7 +25,16 @@
       <icon>resources/icon.png</icon>
     </assets>
     <reuselanguageinvoker>true</reuselanguageinvoker>
-    <news>[B]0.1.25[/B] - Online abeceda filmu a serialu
+    <news>[B]0.1.26[/B] - Tolerantni hledani nazvu filmu a serialu
+- Hledani toleruje drobne preklepy, prohozena pismena, chybejici diakritiku a casti nazvu.
+- Porovnava ceske, puvodni, anglicke i dostupne alternativni nazvy. Presne shody maji prednost.
+- U nelatinkovych nazvu pouzije dostupny anglicky preklad, pokud chybi citelny cesky nazev.
+- Shodne tituly se neduplikuji a strankovani nenacita cely vysledek hledani dopredu.
+- Stejne hledani funguje v klasickem vzhledu, Cinema a pri zadani casti nazvu z abecedy.
+
+-----------------------------------------
+
+[B]0.1.25[/B] - Online abeceda filmu a serialu
 - Filmy i serialy maji nabidku Podle abecedy se slozkami 0-9 a A-Z v klasickem vzhledu i Cinema.
 - Tituly se vyhledavaji online az po vyberu pismene, bez tvorby celeho ceskeho indexu.
 - Doplneno strankovani, ceske varianty pismen a upresneni zacatku nazvu.

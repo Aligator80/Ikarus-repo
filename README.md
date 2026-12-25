@@ -1,5 +1,14 @@
 # Ikarus Kodi Repository
 
+## Ikarus 0.1.26 – tolerantní hledání názvů filmů a seriálů
+
+- Hledání toleruje drobné překlepy, prohozená písmena, chybějící diakritiku i části názvů.
+- Porovnává české, původní, anglické a dostupné alternativní názvy; přesné shody jsou první.
+- U nelatinkových originálů použije dostupný anglický název, pokud chybí čitelný český.
+- Funguje v klasickém vzhledu, Cinema i při zadání části názvu z abecedy. Stránkování načítá pouze potřebné výsledky.
+
+[Stáhnout Ikarus 0.1.26](zips/plugin.video.ikarus/plugin.video.ikarus-0.1.26.zip)
+
 ## Ikarus 0.1.25 – online abeceda filmů a seriálů
 
 - Složky 0–9 a A–Z se zobrazují ihned v klasickém vzhledu i Cinema.
@@ -434,4 +443,5 @@ https://aligator80.github.io/Ikarus-repo/addons.xml
 1. Zvednout verzi v `plugin.video.ikarus/addon.xml`.
 2. Dopsat zmeny do `<news>` v `plugin.video.ikarus/addon.xml` a pripadne do `plugin.video.ikarus/resources/lib/version_info.py`.
 3. Spustit `ikarus-repo-tools/build_and_upload_repo.cmd`.
+
 
