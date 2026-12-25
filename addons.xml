@@ -1,118 +1,39 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.ikarus.db" name="Ikarus DB - ver 0.1.53" version="0.1.53" provider-name="Ikarus">
+<addon id="plugin.video.ikarus" name="Ikarus - WebShare - ver 0.1.25" version="0.1.25" provider-name="Kokutek Robin">
   <requires>
+    <!-- Kodi 19+ (Matrix/Nexus/Omega) -->
     <import addon="xbmc.python" version="3.0.0" />
     <import addon="script.module.requests" version="2.18.4" />
+    <import addon="script.module.beautifulsoup4" version="4.0.0" />
   </requires>
   <extension point="xbmc.python.pluginsource" library="main.py">
     <provides>video</provides>
   </extension>
-  <extension point="xbmc.service" library="service.py" />
+  <extension point="xbmc.service" library="resources/lib/service_downloads.py" start="startup" />
   <extension point="xbmc.addon.metadata">
-    <summary lang="cs_CZ">Filmy a serialy ze serveru Ikarus</summary>
-    <summary lang="en_GB">Movies and series from the Ikarus server</summary>
-    <description lang="cs_CZ">Filmovy a serialovy katalog s prehravanim pres WebShare. Filmy podporuji historii a vlastni seznamy uctu Ikarus.</description>
-    <description lang="en_GB">Movie and series catalog with WebShare playback. Movies support watch history and custom lists for your Ikarus account.</description>
+    <summary lang="cs_CZ">Yet Another Webshare Plugin</summary>
+    <summary lang="en_GB">Yet Another Webshare Plugin</summary>
+    <description lang="cs_CZ">Plugin je pouze procházeč veřejně dostupného webu. Nezodpovídám za obsah poskytovaný tímto webem.</description>
+    <description lang="en_GB">This add-on only simulates browsing a publicly available website. I’m not responsible for the content provided by that site.</description>
+    <disclaimer lang="en_GB">The plugin does not provide any content, it is only a simulation of the browser of a publicly available web site. I am not responsible for the content provided by this site.</disclaimer>
+    <disclaimer lang="sk_SK">Plugin neposkytuje žiaden obsah, je to len simulácia prehliadača verejne dostupnej web stránky. Nie som zodpovedný za obsah, ktorý táto stránka poskytuje.</disclaimer>
+    <disclaimer lang="cs_CZ">Plugin neposkytuje žádný obsah, je to jen simulace prohlížeče veřejně dostupné web stránky. Nejsem zodpovědný za obsah, který tato stránka poskytuje.</disclaimer>
     <platform>all</platform>
-    <license>AGPL-3.0</license>
-    <assets><icon>resources/icon.png</icon></assets>
-    <news>[B]0.1.53[/B] - Autor sdíleného seznamu
-- Autor sdíleného seznamu se zobrazuje v hranatých závorkách za názvem a před počtem filmů.
-
-[B]0.1.52[/B] - Přehrávání při výpadku ověření WebShare
-- Pokud kontrola relace vyprší, Kodi zkusí získat odkaz s poslední ověřenou relací stejného účtu.
-
-[B]0.1.51[/B] - Abeceda bez prázdných složek
-- V abecedě filmů a seriálů se zobrazují pouze skupiny s alespoň jedním titulem.
-
-[B]0.1.50[/B] - Abecední složky filmů a seriálů
-- Řazení ignoruje diakritiku. Složky s více než 25 tituly se člení podle dalšího znaku názvu a zobrazují počty položek.
-
-[B]0.1.49[/B] - Spolehlivější počty v nabídce
-- Nabídka obnovuje počty filmů a seriálů samostatným požadavkem v pětiminutových intervalech. Při výpadku zobrazí poslední uložené hodnoty.
-
-[B]0.1.48[/B] - Nabídka zdrojů podle role účtu
-- Zatím nezařazené zdroje a hledání nových zdrojů vidí moderátor a administrátor. Položku pro schvalování zdrojů vidí administrátor.
-
-[B]0.1.47[/B] - Náhradní zdroj filmu
-- Pokud WebShare ohlásí dočasně nedostupný soubor, doplněk zkusí náhradní zdroj stejného filmu. Při neúspěchu zobrazí důvody obou pokusů.
-
-[B]0.1.46[/B] - Autoři a počty filmů v seznamech
-- Ve sdílených seznamech se zobrazuje uživatelské jméno autora a počet filmů. Vlastní sdílené seznamy jsou zelené v nabídce Moje seznamy, kde mají všechny seznamy počet filmů.
-
-[B]0.1.45[/B] - Sdílené seznamy
-- V nabídce Moje seznamy lze zapnout nebo zrušit sdílení. Vlastní sdílené seznamy jsou červené a seznamy ostatních uživatelů zelené.
-
-[B]0.1.44[/B] - Diagnostika získávání odkazu k přehrání
-- Kodi rozlišuje výběr zdroje, chyby sítě a odpovědi WebShare. Diagnostika nezapisuje přihlašovací údaje ani odkazy.
-
-[B]0.1.43[/B] - Ikony v nabídkách Filmů a Seriálů
-- Vlastní symboly pro položky obou podnabídek. Stejné volby používají stejnou ikonu.
-
-[B]0.1.42[/B] - Ikony hlavní nabídky
-- Vlastní ikony pro Filmy, Seriály, Hledání, Moje seznamy, Rozkoukané, Zhlédnuté a Nastavení.
-
-[B]0.1.41[/B] - Odpočet dalšího dílu
-- Dialog následujícího dílu ukazuje zbývající čas právě přehrávané epizody.
-
-[B]0.1.40[/B] - Pokračování na další díl
-- V nastavení Přehrávání seriálů lze zapnout automatické pokračování a nabídku dalšího dílu po 90 %.
-- Pokračovat označí aktuální díl jako zhlédnutý a přeskočí na další. Zastavit ukončí přehrávání.
-- Další díl automaticky upřednostní zdroj se stejným nebo nejbližším rozlišením.
-
-[B]0.1.39[/B] - Naposledy přidané epizody
-- Přejmenováno Naposledy přidaný seriál.
-- Nová položka Naposledy přidaná epizoda: až 200 posledních zdrojů.
-- Informace vlevo, obrázek vpravo a běžný výběr zdroje k přehrání.
-
-[B]0.1.38[/B] - Prehravani chranenych serialu
-- Epizody predavaji heslo zdroje pri spusteni i pokracovani.
-- Serialy pouzivaji obnovu upravenych bajtu MKV, MP4 a AVI stejne jako filmy.
-- Spolecna priprava prehravani zachovava vyber zdroje, historii, pretaceni a 3D.
-
-[B]0.1.37[/B] - Obnova AVI behem prehravani
-- Podpora vratne zmeny tri bajtu v hlavicce video stopy AVI.
-- Obnova za behu vcetne zvuku, HTTP Range a pretaceni bez stazeni celeho filmu.
-- Zachovana podpora dosavadnich zdroju MKV a MP4.
-
-[B]0.1.36[/B] - Volitelny experiment obnovy 1 az 4 bajtu
-- Mistni sluzba obnovuje male zasahy do kontejneru MKV a MP4 behem streamovani.
-- Podporuje HTTP Range, pretaceni a pokracovani bez stazeni celeho filmu.
-- Bezne zdroje zustavaji na dosavadni prime ceste prehravani.</news>
-  </extension>
-</addon>
-
-
-
-
-
-
-
-
-<addon id="repository.ikarus" name="Ikarus Repository" version="1.0.1" provider-name="Kokutek Robin">
-  <extension point="xbmc.addon.repository" name="Ikarus Repository">
-    <dir minversion="19.0.0">
-      <info compressed="false">https://aligator80.github.io/Ikarus-repo/addons.xml</info>
-      <checksum>https://aligator80.github.io/Ikarus-repo/addons.xml.md5</checksum>
-      <datadir zip="true">https://aligator80.github.io/Ikarus-repo/zips/</datadir>
-      <hashes>false</hashes>
-    </dir>
-  </extension>
-
-  <extension point="xbmc.addon.metadata">
-    <summary lang="cs_CZ">Repozitar pro Ikarus plugin</summary>
-    <summary lang="en_GB">Repository for the Ikarus plugin</summary>
-    <description lang="cs_CZ">Kodi repozitar pro automaticke aktualizace pluginu Ikarus.</description>
-    <description lang="en_GB">Kodi repository for automatic updates of the Ikarus plugin.</description>
-    <platform>all</platform>
+    <license>AGPL 3.0</license>
     <assets>
-      <icon>icon.png</icon>
+      <icon>resources/icon.png</icon>
     </assets>
-  </extension>
-</addon>
+    <reuselanguageinvoker>true</reuselanguageinvoker>
+    <news>[B]0.1.25[/B] - Online abeceda filmu a serialu
+- Filmy i serialy maji nabidku Podle abecedy se slozkami 0-9 a A-Z v klasickem vzhledu i Cinema.
+- Tituly se vyhledavaji online az po vyberu pismene, bez tvorby celeho ceskeho indexu.
+- Doplneno strankovani, ceske varianty pismen a upresneni zacatku nazvu.
+- Online vysledky mohou byt neuplne; presne pocty podle pismen se nezobrazuji.
 
-<addon id="plugin.video.ikarus" name="Ikarus - WebShare - ver 0.1.24" version="0.1.24" provider-name="Kokutek Robin"><requires><!-- Kodi 19+ (Matrix/Nexus/Omega) --><import addon="xbmc.python" version="3.0.0" /><import addon="script.module.requests" version="2.18.4" /><import addon="script.module.beautifulsoup4" version="4.0.0" /></requires><extension point="xbmc.python.pluginsource" library="main.py"><provides>video</provides></extension><extension point="xbmc.service" library="resources/lib/service_downloads.py" start="startup" /><extension point="xbmc.addon.metadata"><summary lang="cs_CZ">Yet Another Webshare Plugin</summary><summary lang="en_GB">Yet Another Webshare Plugin</summary><description lang="cs_CZ">Plugin je pouze procházeč veřejně dostupného webu. Nezodpovídám za obsah poskytovaný tímto webem.</description><description lang="en_GB">This add-on only simulates browsing a publicly available website. I’m not responsible for the content provided by that site.</description><disclaimer lang="en_GB">The plugin does not provide any content, it is only a simulation of the browser of a publicly available web site. I am not responsible for the content provided by this site.</disclaimer><disclaimer lang="sk_SK">Plugin neposkytuje žiaden obsah, je to len simulácia prehliadača verejne dostupnej web stránky. Nie som zodpovedný za obsah, ktorý táto stránka poskytuje.</disclaimer><disclaimer lang="cs_CZ">Plugin neposkytuje žádný obsah, je to jen simulace prohlížeče veřejně dostupné web stránky. Nejsem zodpovědný za obsah, který tato stránka poskytuje.</disclaimer><platform>all</platform><license>AGPL 3.0</license><assets><icon>resources/icon.png</icon></assets><reuselanguageinvoker>true</reuselanguageinvoker><news>[B]0.1.24[/B] - Ochrana pristupoveho kodu Cinema
+-----------------------------------------
+
+[B]0.1.24[/B] - Ochrana pristupoveho kodu Cinema
 - Pristupovy kod Cinema se nezobrazuje v informacich, dokumentaci ani zdrojovem textu doplnku.
 - Odemceni Cinema overuje pouze kryptograficky otisk zadaneho kodu.
 
@@ -361,5 +282,92 @@
 - Fronta stahování a volitelné ukládání nalezených zdrojů.
 - Navazování další epizody u seriálů a volba preferovaného zdroje.
 - Synchronizace stavu přehrávání přes GitHub Gist.
-- Vlastní seznamy se synchronizují přes Trakt.TV.</news></extension></addon>
+- Vlastní seznamy se synchronizují přes Trakt.TV.</news>
+  </extension>
+</addon>
+
+<addon id="repository.ikarus" name="Ikarus Repository" version="1.0.1" provider-name="Kokutek Robin">
+  <extension point="xbmc.addon.repository" name="Ikarus Repository">
+    <dir minversion="19.0.0">
+      <info compressed="false">https://aligator80.github.io/Ikarus-repo/addons.xml</info>
+      <checksum>https://aligator80.github.io/Ikarus-repo/addons.xml.md5</checksum>
+      <datadir zip="true">https://aligator80.github.io/Ikarus-repo/zips/</datadir>
+      <hashes>false</hashes>
+    </dir>
+  </extension>
+
+  <extension point="xbmc.addon.metadata">
+    <summary lang="cs_CZ">Repozitar pro Ikarus plugin</summary>
+    <summary lang="en_GB">Repository for the Ikarus plugin</summary>
+    <description lang="cs_CZ">Kodi repozitar pro automaticke aktualizace pluginu Ikarus.</description>
+    <description lang="en_GB">Kodi repository for automatic updates of the Ikarus plugin.</description>
+    <platform>all</platform>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+  </extension>
+</addon>
+<addon id="plugin.video.ikarus.db" name="Ikarus DB - ver 0.1.53" version="0.1.53" provider-name="Ikarus"><requires><import addon="xbmc.python" version="3.0.0" /><import addon="script.module.requests" version="2.18.4" /></requires><extension point="xbmc.python.pluginsource" library="main.py"><provides>video</provides></extension><extension point="xbmc.service" library="service.py" /><extension point="xbmc.addon.metadata"><summary lang="cs_CZ">Filmy a serialy ze serveru Ikarus</summary><summary lang="en_GB">Movies and series from the Ikarus server</summary><description lang="cs_CZ">Filmovy a serialovy katalog s prehravanim pres WebShare. Filmy podporuji historii a vlastni seznamy uctu Ikarus.</description><description lang="en_GB">Movie and series catalog with WebShare playback. Movies support watch history and custom lists for your Ikarus account.</description><platform>all</platform><license>AGPL-3.0</license><assets><icon>resources/icon.png</icon></assets><news>[B]0.1.53[/B] - Autor sdíleného seznamu
+- Autor sdíleného seznamu se zobrazuje v hranatých závorkách za názvem a před počtem filmů.
+
+[B]0.1.52[/B] - Přehrávání při výpadku ověření WebShare
+- Pokud kontrola relace vyprší, Kodi zkusí získat odkaz s poslední ověřenou relací stejného účtu.
+
+[B]0.1.51[/B] - Abeceda bez prázdných složek
+- V abecedě filmů a seriálů se zobrazují pouze skupiny s alespoň jedním titulem.
+
+[B]0.1.50[/B] - Abecední složky filmů a seriálů
+- Řazení ignoruje diakritiku. Složky s více než 25 tituly se člení podle dalšího znaku názvu a zobrazují počty položek.
+
+[B]0.1.49[/B] - Spolehlivější počty v nabídce
+- Nabídka obnovuje počty filmů a seriálů samostatným požadavkem v pětiminutových intervalech. Při výpadku zobrazí poslední uložené hodnoty.
+
+[B]0.1.48[/B] - Nabídka zdrojů podle role účtu
+- Zatím nezařazené zdroje a hledání nových zdrojů vidí moderátor a administrátor. Položku pro schvalování zdrojů vidí administrátor.
+
+[B]0.1.47[/B] - Náhradní zdroj filmu
+- Pokud WebShare ohlásí dočasně nedostupný soubor, doplněk zkusí náhradní zdroj stejného filmu. Při neúspěchu zobrazí důvody obou pokusů.
+
+[B]0.1.46[/B] - Autoři a počty filmů v seznamech
+- Ve sdílených seznamech se zobrazuje uživatelské jméno autora a počet filmů. Vlastní sdílené seznamy jsou zelené v nabídce Moje seznamy, kde mají všechny seznamy počet filmů.
+
+[B]0.1.45[/B] - Sdílené seznamy
+- V nabídce Moje seznamy lze zapnout nebo zrušit sdílení. Vlastní sdílené seznamy jsou červené a seznamy ostatních uživatelů zelené.
+
+[B]0.1.44[/B] - Diagnostika získávání odkazu k přehrání
+- Kodi rozlišuje výběr zdroje, chyby sítě a odpovědi WebShare. Diagnostika nezapisuje přihlašovací údaje ani odkazy.
+
+[B]0.1.43[/B] - Ikony v nabídkách Filmů a Seriálů
+- Vlastní symboly pro položky obou podnabídek. Stejné volby používají stejnou ikonu.
+
+[B]0.1.42[/B] - Ikony hlavní nabídky
+- Vlastní ikony pro Filmy, Seriály, Hledání, Moje seznamy, Rozkoukané, Zhlédnuté a Nastavení.
+
+[B]0.1.41[/B] - Odpočet dalšího dílu
+- Dialog následujícího dílu ukazuje zbývající čas právě přehrávané epizody.
+
+[B]0.1.40[/B] - Pokračování na další díl
+- V nastavení Přehrávání seriálů lze zapnout automatické pokračování a nabídku dalšího dílu po 90 %.
+- Pokračovat označí aktuální díl jako zhlédnutý a přeskočí na další. Zastavit ukončí přehrávání.
+- Další díl automaticky upřednostní zdroj se stejným nebo nejbližším rozlišením.
+
+[B]0.1.39[/B] - Naposledy přidané epizody
+- Přejmenováno Naposledy přidaný seriál.
+- Nová položka Naposledy přidaná epizoda: až 200 posledních zdrojů.
+- Informace vlevo, obrázek vpravo a běžný výběr zdroje k přehrání.
+
+[B]0.1.38[/B] - Prehravani chranenych serialu
+- Epizody predavaji heslo zdroje pri spusteni i pokracovani.
+- Serialy pouzivaji obnovu upravenych bajtu MKV, MP4 a AVI stejne jako filmy.
+- Spolecna priprava prehravani zachovava vyber zdroje, historii, pretaceni a 3D.
+
+[B]0.1.37[/B] - Obnova AVI behem prehravani
+- Podpora vratne zmeny tri bajtu v hlavicce video stopy AVI.
+- Obnova za behu vcetne zvuku, HTTP Range a pretaceni bez stazeni celeho filmu.
+- Zachovana podpora dosavadnich zdroju MKV a MP4.
+
+[B]0.1.36[/B] - Volitelny experiment obnovy 1 az 4 bajtu
+- Mistni sluzba obnovuje male zasahy do kontejneru MKV a MP4 behem streamovani.
+- Podporuje HTTP Range, pretaceni a pokracovani bez stazeni celeho filmu.
+- Bezne zdroje zustavaji na dosavadni prime ceste prehravani.</news></extension></addon>
 </addons>

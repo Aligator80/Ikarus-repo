@@ -1,5 +1,13 @@
 # Ikarus Kodi Repository
 
+## Ikarus 0.1.25 – online abeceda filmů a seriálů
+
+- Složky 0–9 a A–Z se zobrazují ihned v klasickém vzhledu i Cinema.
+- Tituly se vyhledávají online po výběru písmene; lze stránkovat a zadat delší začátek názvu.
+- Není potřeba vytvářet celý český index. Online výsledky mohou být neúplné a neukazují přesné počty podle písmen.
+
+[Stáhnout Ikarus 0.1.25](zips/plugin.video.ikarus/plugin.video.ikarus-0.1.25.zip)
+
 ## Ikarus DB 0.1.53 – autor sdíleného seznamu
 
 Autor sdíleného seznamu se zobrazuje v hranatých závorkách za názvem a před počtem filmů.
@@ -426,3 +434,4 @@ https://aligator80.github.io/Ikarus-repo/addons.xml
 1. Zvednout verzi v `plugin.video.ikarus/addon.xml`.
 2. Dopsat zmeny do `<news>` v `plugin.video.ikarus/addon.xml` a pripadne do `plugin.video.ikarus/resources/lib/version_info.py`.
 3. Spustit `ikarus-repo-tools/build_and_upload_repo.cmd`.
+
